@@ -1394,7 +1394,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@mongodb-js/saslprep@npm:^1.4.11, @mongodb-js/saslprep@npm:^1.5.0":
+"@mongodb-js/saslprep@npm:^1.5.0":
   version: 1.6.3
   resolution: "@mongodb-js/saslprep@npm:1.6.3"
   dependencies:
@@ -1564,6 +1564,18 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@napi-rs/wasm-runtime@npm:1.1.6":
+  version: 1.1.6
+  resolution: "@napi-rs/wasm-runtime@npm:1.1.6"
+  dependencies:
+    "@tybys/wasm-util": "npm:^0.10.3"
+  peerDependencies:
+    "@emnapi/core": ^1.7.1
+    "@emnapi/runtime": ^1.7.1
+  checksum: 10c0/344518bf3ef65051dda4c00969f293aa4a21ab7dc7822b3f48519b17cd5eaa3f0bc34898d115d50ba59b1817a0cb905d46f7a7223c8249239cd14c28db388e10
+  languageName: node
+  linkType: hard
+
 "@napi-rs/wasm-runtime@npm:^0.2.11":
   version: 0.2.12
   resolution: "@napi-rs/wasm-runtime@npm:0.2.12"
@@ -1653,9 +1665,23 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@rolldown/binding-android-arm64@npm:1.1.8":
+  version: 1.1.8
+  resolution: "@rolldown/binding-android-arm64@npm:1.1.8"
+  conditions: os=android & cpu=arm64
+  languageName: node
+  linkType: hard
+
 "@rolldown/binding-darwin-arm64@npm:1.1.5":
   version: 1.1.5
   resolution: "@rolldown/binding-darwin-arm64@npm:1.1.5"
+  conditions: os=darwin & cpu=arm64
+  languageName: node
+  linkType: hard
+
+"@rolldown/binding-darwin-arm64@npm:1.1.8":
+  version: 1.1.8
+  resolution: "@rolldown/binding-darwin-arm64@npm:1.1.8"
   conditions: os=darwin & cpu=arm64
   languageName: node
   linkType: hard
@@ -1667,9 +1693,23 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@rolldown/binding-darwin-x64@npm:1.1.8":
+  version: 1.1.8
+  resolution: "@rolldown/binding-darwin-x64@npm:1.1.8"
+  conditions: os=darwin & cpu=x64
+  languageName: node
+  linkType: hard
+
 "@rolldown/binding-freebsd-x64@npm:1.1.5":
   version: 1.1.5
   resolution: "@rolldown/binding-freebsd-x64@npm:1.1.5"
+  conditions: os=freebsd & cpu=x64
+  languageName: node
+  linkType: hard
+
+"@rolldown/binding-freebsd-x64@npm:1.1.8":
+  version: 1.1.8
+  resolution: "@rolldown/binding-freebsd-x64@npm:1.1.8"
   conditions: os=freebsd & cpu=x64
   languageName: node
   linkType: hard
@@ -1681,9 +1721,23 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@rolldown/binding-linux-arm-gnueabihf@npm:1.1.8":
+  version: 1.1.8
+  resolution: "@rolldown/binding-linux-arm-gnueabihf@npm:1.1.8"
+  conditions: os=linux & cpu=arm
+  languageName: node
+  linkType: hard
+
 "@rolldown/binding-linux-arm64-gnu@npm:1.1.5":
   version: 1.1.5
   resolution: "@rolldown/binding-linux-arm64-gnu@npm:1.1.5"
+  conditions: os=linux & cpu=arm64 & libc=glibc
+  languageName: node
+  linkType: hard
+
+"@rolldown/binding-linux-arm64-gnu@npm:1.1.8":
+  version: 1.1.8
+  resolution: "@rolldown/binding-linux-arm64-gnu@npm:1.1.8"
   conditions: os=linux & cpu=arm64 & libc=glibc
   languageName: node
   linkType: hard
@@ -1695,9 +1749,23 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@rolldown/binding-linux-arm64-musl@npm:1.1.8":
+  version: 1.1.8
+  resolution: "@rolldown/binding-linux-arm64-musl@npm:1.1.8"
+  conditions: os=linux & cpu=arm64 & libc=musl
+  languageName: node
+  linkType: hard
+
 "@rolldown/binding-linux-ppc64-gnu@npm:1.1.5":
   version: 1.1.5
   resolution: "@rolldown/binding-linux-ppc64-gnu@npm:1.1.5"
+  conditions: os=linux & cpu=ppc64 & libc=glibc
+  languageName: node
+  linkType: hard
+
+"@rolldown/binding-linux-ppc64-gnu@npm:1.1.8":
+  version: 1.1.8
+  resolution: "@rolldown/binding-linux-ppc64-gnu@npm:1.1.8"
   conditions: os=linux & cpu=ppc64 & libc=glibc
   languageName: node
   linkType: hard
@@ -1709,9 +1777,23 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@rolldown/binding-linux-s390x-gnu@npm:1.1.8":
+  version: 1.1.8
+  resolution: "@rolldown/binding-linux-s390x-gnu@npm:1.1.8"
+  conditions: os=linux & cpu=s390x & libc=glibc
+  languageName: node
+  linkType: hard
+
 "@rolldown/binding-linux-x64-gnu@npm:1.1.5":
   version: 1.1.5
   resolution: "@rolldown/binding-linux-x64-gnu@npm:1.1.5"
+  conditions: os=linux & cpu=x64 & libc=glibc
+  languageName: node
+  linkType: hard
+
+"@rolldown/binding-linux-x64-gnu@npm:1.1.8":
+  version: 1.1.8
+  resolution: "@rolldown/binding-linux-x64-gnu@npm:1.1.8"
   conditions: os=linux & cpu=x64 & libc=glibc
   languageName: node
   linkType: hard
@@ -1723,9 +1805,23 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@rolldown/binding-linux-x64-musl@npm:1.1.8":
+  version: 1.1.8
+  resolution: "@rolldown/binding-linux-x64-musl@npm:1.1.8"
+  conditions: os=linux & cpu=x64 & libc=musl
+  languageName: node
+  linkType: hard
+
 "@rolldown/binding-openharmony-arm64@npm:1.1.5":
   version: 1.1.5
   resolution: "@rolldown/binding-openharmony-arm64@npm:1.1.5"
+  conditions: os=openharmony & cpu=arm64
+  languageName: node
+  linkType: hard
+
+"@rolldown/binding-openharmony-arm64@npm:1.1.8":
+  version: 1.1.8
+  resolution: "@rolldown/binding-openharmony-arm64@npm:1.1.8"
   conditions: os=openharmony & cpu=arm64
   languageName: node
   linkType: hard
@@ -1741,6 +1837,17 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@rolldown/binding-wasm32-wasi@npm:1.1.8":
+  version: 1.1.8
+  resolution: "@rolldown/binding-wasm32-wasi@npm:1.1.8"
+  dependencies:
+    "@emnapi/core": "npm:1.11.1"
+    "@emnapi/runtime": "npm:1.11.1"
+    "@napi-rs/wasm-runtime": "npm:1.1.6"
+  conditions: cpu=wasm32
+  languageName: node
+  linkType: hard
+
 "@rolldown/binding-win32-arm64-msvc@npm:1.1.5":
   version: 1.1.5
   resolution: "@rolldown/binding-win32-arm64-msvc@npm:1.1.5"
@@ -1748,9 +1855,23 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@rolldown/binding-win32-arm64-msvc@npm:1.1.8":
+  version: 1.1.8
+  resolution: "@rolldown/binding-win32-arm64-msvc@npm:1.1.8"
+  conditions: os=win32 & cpu=arm64
+  languageName: node
+  linkType: hard
+
 "@rolldown/binding-win32-x64-msvc@npm:1.1.5":
   version: 1.1.5
   resolution: "@rolldown/binding-win32-x64-msvc@npm:1.1.5"
+  conditions: os=win32 & cpu=x64
+  languageName: node
+  linkType: hard
+
+"@rolldown/binding-win32-x64-msvc@npm:1.1.8":
+  version: 1.1.8
+  resolution: "@rolldown/binding-win32-x64-msvc@npm:1.1.8"
   conditions: os=win32 & cpu=x64
   languageName: node
   linkType: hard
@@ -2973,10 +3094,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"bson@npm:^7.2.0, bson@npm:^7.3.2":
+"bson@npm:^7.3.2":
   version: 7.3.4
   resolution: "bson@npm:7.3.4"
   checksum: 10c0/8bef34eec1892ca7e5d59c1c44cd807acdc42f5933ff93c47d8f3e3cfb822aeda86c73e01975599934029e06d7393ffb38bea8ed2683920f1c0cad6a5ccaa282
+  languageName: node
+  linkType: hard
+
+"bson@npm:^7.3.4":
+  version: 7.4.0
+  resolution: "bson@npm:7.4.0"
+  checksum: 10c0/1e461b3e9e05d53f8266b316d2c9f6661425c2df32446f526470ad94ba603a6252192c9bb9e4b44395c441f26160b5b4e803f64d5e2b3e6de027cfd27d5d08ce
   languageName: node
   linkType: hard
 
@@ -3217,7 +3345,7 @@ __metadata:
     react-dom: "npm:^19.2.4"
     react-i18next: "npm:^17.0.2"
     react-router-dom: "npm:^7.18.4"
-    vite: "npm:~8.1.6"
+    vite: "npm:~8.1.7"
     vitest: "npm:^4.1.12"
     web-vitals: "npm:^5.2.0"
   languageName: unknown
@@ -3766,10 +3894,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"entities@npm:^6.0.0":
-  version: 6.0.1
-  resolution: "entities@npm:6.0.1"
-  checksum: 10c0/ed836ddac5acb34341094eb495185d527bd70e8632b6c0d59548cbfa23defdbae70b96f9a405c82904efa421230b5b3fd2283752447d737beffd3f3e6ee74414
+"entities@npm:^9.0.0":
+  version: 9.0.0
+  resolution: "entities@npm:9.0.0"
+  checksum: 10c0/ef713ce6256d2d878390376f0c42e6ccfeee9032c57c48bd224b9a48f8eb44d4403ad4321d1aeebe973fb08eac8ab324abeebc04a92748c0bac9261968e6d395
   languageName: node
   linkType: hard
 
@@ -6669,7 +6797,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"mongodb-connection-string-url@npm:^7.0.1, mongodb-connection-string-url@npm:^7.0.2":
+"mongodb-connection-string-url@npm:^7.0.2":
   version: 7.0.3
   resolution: "mongodb-connection-string-url@npm:7.0.3"
   dependencies:
@@ -6679,9 +6807,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"mongodb-memory-server-core@npm:11.4.0":
-  version: 11.4.0
-  resolution: "mongodb-memory-server-core@npm:11.4.0"
+"mongodb-memory-server-core@npm:12.1.0":
+  version: 12.1.0
+  resolution: "mongodb-memory-server-core@npm:12.1.0"
   dependencies:
     async-mutex: "npm:^0.5.0"
     camelcase: "npm:^6.3.0"
@@ -6689,33 +6817,33 @@ __metadata:
     find-cache-dir: "npm:^3.3.2"
     follow-redirects: "npm:^1.16.3"
     https-proxy-agent: "npm:^7.0.6"
-    mongodb: "npm:~7.5.0"
+    mongodb: "npm:^7.9.0"
     new-find-package-json: "npm:^2.0.0"
-    semver: "npm:^7.8.5"
+    semver: "npm:^7.8.6"
     tar-stream: "npm:^3.2.1"
     tslib: "npm:^2.9.1"
     yauzl: "npm:^3.4.0"
-  checksum: 10c0/7f6c629cfca555e02addb25b26088bfc5e85d62abd1e5fc15491656c53afe138da4272c8aafd9c69ed39d9a8ec95a809be056395df2422c59354462d6f0ea41a
+  checksum: 10c0/42e297411373f13d02226697774303849c16206318740ef77ae5394889b6fe9cb748e1e9bb12bb4b71c7b4f6c914e8d919d610914af5cbaa0ca6ef167ea35f82
   languageName: node
   linkType: hard
 
-"mongodb-memory-server@npm:^11.0.1":
-  version: 11.4.0
-  resolution: "mongodb-memory-server@npm:11.4.0"
+"mongodb-memory-server@npm:^12.1.0":
+  version: 12.1.0
+  resolution: "mongodb-memory-server@npm:12.1.0"
   dependencies:
-    mongodb-memory-server-core: "npm:11.4.0"
+    mongodb-memory-server-core: "npm:12.1.0"
     tslib: "npm:^2.9.1"
-  checksum: 10c0/a3dcb10549a75d5f02c7c69ae1894fffaa83efef2b7e441a34691415466160b130d7aef38ccbb9b4a9cb1b2836c317fd1066fda43ab03cd597789ddb3ed0af2c
+  checksum: 10c0/773296c05b9893164983269559bea2e411835baf3e596e17bbc72c19da9952d4c47ee92d25606ee298c352e3ba2a887633878c1887be16902fed7460d4d270cb
   languageName: node
   linkType: hard
 
-"mongodb@npm:~7.5.0":
-  version: 7.5.0
-  resolution: "mongodb@npm:7.5.0"
+"mongodb@npm:^7.9.0":
+  version: 7.10.1
+  resolution: "mongodb@npm:7.10.1"
   dependencies:
-    "@mongodb-js/saslprep": "npm:^1.4.11"
-    bson: "npm:^7.2.0"
-    mongodb-connection-string-url: "npm:^7.0.1"
+    "@mongodb-js/saslprep": "npm:^1.5.0"
+    bson: "npm:^7.3.4"
+    mongodb-connection-string-url: "npm:^7.0.2"
   peerDependencies:
     "@aws-sdk/credential-providers": ^3.806.0
     "@mongodb-js/zstd": ^7.0.0
@@ -6739,7 +6867,7 @@ __metadata:
       optional: true
     socks:
       optional: true
-  checksum: 10c0/468db2b24fa3e497d6212bc3073c008b46ebffdace1197be5982c976d61e962e85727ac4443c6c8b59a9baed10d14ed589b6ea9234e87727469d7a19e82f9cd0
+  checksum: 10c0/c337adea41e3d83913d3d2093bfb731bc7e03fb11f6ab12c8e2b1afa753e3be09aad1c1d178cf5c092f231ce20b91c19dfa07a3bdaf55d20e12f7d3fe2fd8eb4
   languageName: node
   linkType: hard
 
@@ -7185,12 +7313,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"parse5@npm:^8.0.0":
-  version: 8.0.0
-  resolution: "parse5@npm:8.0.0"
+"parse5@npm:8.1.1":
+  version: 8.1.1
+  resolution: "parse5@npm:8.1.1"
   dependencies:
-    entities: "npm:^6.0.0"
-  checksum: 10c0/8279892dcd77b2f2229707f60eb039e303adf0288812b2a8fd5acf506a4d432da833c6c5d07a6554bef722c2367a81ef4a1f7e9336564379a7dba3e798bf16b3
+    entities: "npm:^9.0.0"
+  checksum: 10c0/b0c248e09baf90ad137ccc3542ecb6d942b6b98e38cd693da20b392d6d440ac4475dbf97fa58eecd01bbaadba39b738d88c6dfce5d8ae2681ef561e0481e69a7
   languageName: node
   linkType: hard
 
@@ -7778,6 +7906,64 @@ __metadata:
   languageName: node
   linkType: hard
 
+"rolldown@npm:~1.1.7":
+  version: 1.1.8
+  resolution: "rolldown@npm:1.1.8"
+  dependencies:
+    "@oxc-project/types": "npm:=0.139.0"
+    "@rolldown/binding-android-arm64": "npm:1.1.8"
+    "@rolldown/binding-darwin-arm64": "npm:1.1.8"
+    "@rolldown/binding-darwin-x64": "npm:1.1.8"
+    "@rolldown/binding-freebsd-x64": "npm:1.1.8"
+    "@rolldown/binding-linux-arm-gnueabihf": "npm:1.1.8"
+    "@rolldown/binding-linux-arm64-gnu": "npm:1.1.8"
+    "@rolldown/binding-linux-arm64-musl": "npm:1.1.8"
+    "@rolldown/binding-linux-ppc64-gnu": "npm:1.1.8"
+    "@rolldown/binding-linux-s390x-gnu": "npm:1.1.8"
+    "@rolldown/binding-linux-x64-gnu": "npm:1.1.8"
+    "@rolldown/binding-linux-x64-musl": "npm:1.1.8"
+    "@rolldown/binding-openharmony-arm64": "npm:1.1.8"
+    "@rolldown/binding-wasm32-wasi": "npm:1.1.8"
+    "@rolldown/binding-win32-arm64-msvc": "npm:1.1.8"
+    "@rolldown/binding-win32-x64-msvc": "npm:1.1.8"
+    "@rolldown/pluginutils": "npm:^1.0.0"
+  dependenciesMeta:
+    "@rolldown/binding-android-arm64":
+      optional: true
+    "@rolldown/binding-darwin-arm64":
+      optional: true
+    "@rolldown/binding-darwin-x64":
+      optional: true
+    "@rolldown/binding-freebsd-x64":
+      optional: true
+    "@rolldown/binding-linux-arm-gnueabihf":
+      optional: true
+    "@rolldown/binding-linux-arm64-gnu":
+      optional: true
+    "@rolldown/binding-linux-arm64-musl":
+      optional: true
+    "@rolldown/binding-linux-ppc64-gnu":
+      optional: true
+    "@rolldown/binding-linux-s390x-gnu":
+      optional: true
+    "@rolldown/binding-linux-x64-gnu":
+      optional: true
+    "@rolldown/binding-linux-x64-musl":
+      optional: true
+    "@rolldown/binding-openharmony-arm64":
+      optional: true
+    "@rolldown/binding-wasm32-wasi":
+      optional: true
+    "@rolldown/binding-win32-arm64-msvc":
+      optional: true
+    "@rolldown/binding-win32-x64-msvc":
+      optional: true
+  bin:
+    rolldown: ./bin/cli.mjs
+  checksum: 10c0/35af035e90b917cc4003dc20beb7aaa248fda9322bb4ae53fc2ad75ea87348f38bd479c59a13f00ef17e45e9300efab4ce080bc920ce2d965f9a3b1366756813
+  languageName: node
+  linkType: hard
+
 "router@npm:^2.2.0":
   version: 2.2.0
   resolution: "router@npm:2.2.0"
@@ -7864,25 +8050,16 @@ __metadata:
   languageName: node
   linkType: hard
 
-"semver@npm:^6.0.0, semver@npm:^6.3.1":
-  version: 6.3.1
-  resolution: "semver@npm:6.3.1"
+"semver@npm:6.3.2":
+  version: 6.3.2
+  resolution: "semver@npm:6.3.2"
   bin:
     semver: bin/semver.js
-  checksum: 10c0/e3d79b609071caa78bcb6ce2ad81c7966a46a7431d9d58b8800cfa9cb6a63699b3899a0e4bcce36167a284578212d9ae6942b6929ba4aa5015c079a67751d42d
+  checksum: 10c0/210073b9a7ca6e854ae003d2a735937ac9bce09b34975f28e1dd4c9fce41c1ebfa11aa2babf25ed72c1c79037db39ef7cfba441d05888d558745f47becc14c8f
   languageName: node
   linkType: hard
 
-"semver@npm:^7.3.5, semver@npm:^7.5.3, semver@npm:^7.5.4, semver@npm:^7.7.2":
-  version: 7.7.4
-  resolution: "semver@npm:7.7.4"
-  bin:
-    semver: bin/semver.js
-  checksum: 10c0/5215ad0234e2845d4ea5bb9d836d42b03499546ddafb12075566899fc617f68794bb6f146076b6881d755de17d6c6cc73372555879ec7dce2c2feee947866ad2
-  languageName: node
-  linkType: hard
-
-"semver@npm:^7.8.5":
+"semver@npm:7.8.6, semver@npm:^7.8.6":
   version: 7.8.6
   resolution: "semver@npm:7.8.6"
   bin:
@@ -7938,7 +8115,7 @@ __metadata:
     jest: "npm:^30.3.0"
     jwks-rsa: "npm:^4.0.1"
     kill-port: "npm:^2.0.1"
-    mongodb-memory-server: "npm:^11.0.1"
+    mongodb-memory-server: "npm:^12.1.0"
     mongoose: "npm:^9.11.4"
     nodemon: "npm:^3.1.14"
     prettier: "npm:^3.8.1"
@@ -9045,7 +9222,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"vite@npm:^6.0.0 || ^7.0.0 || ^8.0.0, vite@npm:~8.1.6":
+"vite@npm:^6.0.0 || ^7.0.0 || ^8.0.0":
   version: 8.1.6
   resolution: "vite@npm:8.1.6"
   dependencies:
@@ -9099,6 +9276,63 @@ __metadata:
   bin:
     vite: bin/vite.js
   checksum: 10c0/d931d627838f1de14e3918972e962118202bf95c266c81125823116d255171e2d5de436cfdddcfef61985741fdb894bd1a03819a651148c9e9b6a886fa5595c9
+  languageName: node
+  linkType: hard
+
+"vite@npm:~8.1.7":
+  version: 8.1.7
+  resolution: "vite@npm:8.1.7"
+  dependencies:
+    fsevents: "npm:~2.3.3"
+    lightningcss: "npm:^1.32.0"
+    picomatch: "npm:^4.0.5"
+    postcss: "npm:^8.5.17"
+    rolldown: "npm:~1.1.7"
+    tinyglobby: "npm:^0.2.17"
+  peerDependencies:
+    "@types/node": ^20.19.0 || >=22.12.0
+    "@vitejs/devtools": ^0.3.0
+    esbuild: ^0.27.0 || ^0.28.0
+    jiti: ">=1.21.0"
+    less: ^4.0.0
+    sass: ^1.70.0
+    sass-embedded: ^1.70.0
+    stylus: ">=0.54.8"
+    sugarss: ^5.0.0
+    terser: ^5.16.0
+    tsx: ^4.8.1
+    yaml: ^2.4.2
+  dependenciesMeta:
+    fsevents:
+      optional: true
+  peerDependenciesMeta:
+    "@types/node":
+      optional: true
+    "@vitejs/devtools":
+      optional: true
+    esbuild:
+      optional: true
+    jiti:
+      optional: true
+    less:
+      optional: true
+    sass:
+      optional: true
+    sass-embedded:
+      optional: true
+    stylus:
+      optional: true
+    sugarss:
+      optional: true
+    terser:
+      optional: true
+    tsx:
+      optional: true
+    yaml:
+      optional: true
+  bin:
+    vite: bin/vite.js
+  checksum: 10c0/5df08da8526f43ed666835f42ee35184e38db569daeb47d1596ef5b52843dafd2a7b646b1cc2e2731b73bcefcbab855b9cdf41aec344a1e4df6e5b30ee35fb6d
   languageName: node
   linkType: hard
 
